@@ -6,7 +6,7 @@ Welcome to the Kachmazov-Zaur wiki!
 # Описание проекта 
 Сервис для проверки домашних заданий
 # Участники
-1. [Качмазов Заур] (https://github.com/Krocodiller)
+1. [КачмазовЗаурЭмзарович] (https://github.com/Krocodiller)
 # UseCase диаграмма
 ![](https://github.com/Krocodiller/image/blob/main/UseCase.png)
 # Диаграмма классов сервера
